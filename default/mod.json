@@ -1,17 +1,30 @@
 {
-	"geode": "{{ geode }}",
+	"geode": "6.0.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
+	"id": "zoinkms.fakemodbadge",
+	"name": "Fake Mod Badge",
+	"version": "v1.0.0",
+	"developer": "zoinkms",
+	"description": "Kendi profiline sahte Moderator, Elder Moderator veya Leaderboard Moderator rozeti ekler.",
 	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
+		"geode.node-ids": ">=v1.25.1"
+	},
+	"settings": {
+		"badge-type": {
+			"type": "string",
+			"name": "Rozet Tipi",
+			"description": "Profilde gorunecek rozeti sec.",
+			"default": "Elder Mod",
+			"one-of": [
+				"Mod",
+				"Elder Mod",
+				"Leaderboard Mod"
+			]
+		}
 	}
 }
